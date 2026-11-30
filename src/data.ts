@@ -1,0 +1,141 @@
+// Edit content
+export interface Entry { title: string; org: string; period: string; points: string[]; links?: { label: string; url: string }[]; }
+export interface Project { name: string; description: string; tags: string[]; link?: string; image?: string; details?: string[]; gallery?: { src: string; caption: string }[]; }
+export interface Publication { title: string; authors: string; venue: string; year: number; status: "Published" | "Under review" | "Accepted"; link?: string; }
+export interface Achievement { year: string; text: string; link?: string; }
+
+export const profile = {
+  name: "Buwaneka Epakanda",
+  role: "Research Assistant @ Multidisciplinary AI Research Center (MARC), University of Peradeniya",
+  affiliation: "Multidisciplinary AI Research Center (MARC), University of Peradeniya",
+  email: "e19101@eng.pdn.ac.lk",
+  email2: "your.second@gmail.com",
+  phone: "+94 76 264 5823",
+  website: "https://",
+  location: "Kandy, Sri Lanka",
+  photo: "profile.jpg",
+  cvUrl: "https://drive.google.com/file/d/1ySHxP8mBA4jsLD5vghJ9kSHT9Lmpl7Ij/view?usp=sharing",
+  links: { github: "https://github.com/", scholar: "https://scholar.google.com/", linkedin: "https://linkedin.com/in/", orcid: "https://orcid.org/" },
+  bio: [
+    "Electrical and Electronic Engineering researcher working at the intersection of implicit neural representations, computational imaging, and computer vision.",
+    "My research spans theoretical analysis of INRs, INR-based image colourisation, and image-driven plant monitoring for agrivoltaic tea cultivation.",
+    "I am interested in developing mathematically grounded learning methods that connect visual representation with practical problems in imaging and agriculture.",
+  ],
+  interests: ["Implicit Representations", "Computer Vision", "Dynamical Systems", "Signal Processing"],
+};
+
+export const highlights = [
+  { value: "5", label: "Publications" },
+  { value: "4", label: "Research projects" },
+  { value: "3", label: "Awards" },
+];
+
+export const education: Entry[] = [
+  { title: "BSc.(Hons) in Electrical and Electronic Engineering", org: "Faculty of Engineering, University of Peradeniya, Sri Lanka", period: "March 2021- August 2025", points: ["Courses: Communication Theory, Advanced Signal Processing, Nonlinear Multi-variable Systems, Communication Systems, Digital Signal Processing, Optimization, Electromagnetic Theory, Power Systems", "GPA 4.0 / 4.0"],
+      links: [
+          { label: "Transcript", url: "https://drive.google.com/file/d/1FBociqM6MZTU09279I0WeWqwvL1nyGU1/view" },
+          { label: "Degree Certificate", url: "https://drive.google.com/file/d/1FIdX5Iv8QD0LY_MqZv59lCjX60XbZu8P/view" },
+        ],
+  },
+  { title: " G.C.E. Advanced Level Examination", org: "Physical Science Stream", period: "August 2019", points: ["Z-score: 2.7664", "National Rank 53/18000+", "Subjects: Combined Mathematics, Physics, Chemistry"],
+      links: [
+            { label: "Credentials", url: "https://drive.google.com/file/d/1inK35ueRPsvZtEcjcckO37Co2Ht0l-dO/view" },
+          ],
+  },
+];
+
+export const experience: Entry[] = [
+  { title: "Research Assistant", org: "Multidisciplinary AI Research Center, University of Peradeniya", period: "August 2025- Present", points: ["Gen AI INRs: Creating novel activations and theoretical analysis for INRs", " Heritage AI: Old image restoration via generative models", " Digital Twins for Agrovoltaics: Creating digital twin framework for resource optimization in agrovoltaics"] },
+  { title: "Electrical and Electronic Engineer (Intern)", org: "TIEC Pvt. Ltd.", period: "August 2024 - October 2024", points: ["Radiology Information Systems (RIS): Research and development of predictive analytics tools for RIS", "Smart Agriculture: Research and development of IoT devices for smart agriculture."] },
+  { title: "Research Assistant (Intern)", org: "QBITS Battery Research Laboratory, CodeGen International Pvt. Ltd.", period: "August 2023 - October 2023", points: ["Control System for Flow Batteries: Design and implementation of a control system to control the fluid flow in Zinc-Bromide flow batteries."] },
+];
+
+
+export const projects: Project[] = [
+  {
+    name: "GenAI INRs: (Work in progress)",
+    description: "The project focuses on developing novel activations and theoretical explanations to mitigate a common phenomenon observed in neural networks, known as the spectral bias.",
+    tags: [
+      "Spectral Bias",
+      "Chebyshev Polynomials",
+      "Complex Sinusoidal Modulation",
+      "Complex Valued Neural Networks",
+      "Neural Tangent Kernel"
+    ],
+    link: "https://cosmo-inr.github.io/",
+    image: "/projects/project2.jpg",
+    details: [
+      "First paragraph with the background and motivation of the project."
+    ],
+    gallery: [
+      {
+        src: "/projects/project1_1.jpg",
+        caption: "Overview of the benchmark pipeline."
+      },
+      {
+        src: "/projects/project1_1.jpg",
+        caption: "Accuracy under increasing dataset shift."
+      },
+      {
+        src: "/projects/project1_1.jpg",
+        caption: "Accuracy under increasing dataset shift."
+      }
+    ]
+  },
+  {
+    name: "Heritage AI: (Work in progress)",
+    description: "This project, funded by NVIDIA, focuses on restoring old images via generative AI using implicit neural representations and diffusion models.",
+    tags: [
+      "Image Denoising",
+      "Image Super-resolution",
+      "Colorization"
+    ],
+    image: "/projects/project2.jpg"
+  },
+  {
+    name: "Digital Twin Framework for Agrovoltaics: (Work in progress)",
+    description: "Use computer vision to extract growth parameters of different crops via image segmentation. Modeling the growth by learning the non-linear mapping between the growth parameters and environmental conditions in an agrovoltaic site. Using digital twins to provide feedback to optimize the use of resources.",
+    tags: [
+      "Image Segmentation",
+      "Neural Differential Equations",
+      "Stochastic Processes",
+      "Digital Twins"
+    ]
+  }
+];
+
+
+export const publications: Publication[] = [
+  { title: "COSMO-INR: Complex Sinusoidal Modulation for Implicit Neural Representations", authors: "Pandula Thennakoon, Avishka Ranasinghe, Mario De Silva, Buwaneka Epakanda, Roshan Godaliyadda, Mervyn Parakrama Bandara Ekanayake, Vijitha R. Herath", venue: "International Conference on Learning Representations 2026 (ICLR 2026)", year: 2026, status: "Accepted", link: "https://doi.org/10.48550/arXiv.2505.11640"},
+  { title: "From Samples to Functions: Implicit Neural Representations for Continuous Modeling", authors: "Buwaneka Epakanda, Mario De Silva, Avishka Ranasinghe, Pandula Thennakoon,Roshan Godaliyadda, Parakrama Ekanayake, Vijitha Herath", venue: "International Conference on Industrial and Information Systems 2025 (ICIIS 2025)", year: 2025, status: "Accepted" },
+  { title: "Computer Vision-Based Remote Monitoring System for Phenotyping and Analysis of Tea", authors: "B.A.B. Epakanda,J.M.T.R.B. Navarathne,T.D. Samarasekera,J.B. Ekanayake,G.M.R.I. Godaliyadda,M.P.B. Ekanayake", venue: "International Conference on Industrial and Information Systems 2025 (ICIIS 2025)", year: 2025, status: "Accepted", link: "" },
+  { title: "Remote sensing and computer vision for tea Agrovoltaic optimization", authors: "B.A.B. Epakanda,J.M.T.R.B. Navarathne,T.D. Samarasekera, J.B. Ekanayake, G.M.R.I. Godaliyadda,M.P.B. Ekanayake", venue: "Abstract publication at: International Conference on Climate Change and Agriculture in Tropical Latitudes (CCATL) 2025", year: 2025, status: "Published" },
+  { title: "Feature Conditioned Diffusion for Audio Generation", authors: "Shakthi Perera, Sandunika Ranasinghe, Senith Jayakody,Buwaneka Epakanda, Roshan Godaliyadda, Mervyn Parakrama Ekanayake", venue: "International Conference on Industrial and Information Systems 2025 (ICIIS 2025)", year: 2025, status: "Accepted" }
+];
+
+export const achievements: Achievement[] = [
+  { year: "2025", text: "Prof. E. F.Bartholomeusz Prize for the best engineering mathematics undergraduate project", link: "https://docs.google.com/document/d/1P3own-u2kCDQg67cmwGZV5tEvcThcXYPD7Gl3i-341M/edit?usp=sharing" },
+  { year: "2025", text: "SLASSCOM National Ingenuity Award for the best undergraduate project in Central Province", link: "https://docs.google.com/document/d/1P3own-u2kCDQg67cmwGZV5tEvcThcXYPD7Gl3i-341M/edit?usp=sharing" },
+  { year: "2023", text: "Dr. Tilak Peiris Award for the best performance in the general programme in engineering" , link: "https://docs.google.com/document/d/1P3own-u2kCDQg67cmwGZV5tEvcThcXYPD7Gl3i-341M/edit?usp=sharing"},
+  { year: "2023", text: "Peradeniya University Alumni Association of New South Wales (PUAAN) Scholarship for the best performance in the general program in engineering", link: "https://docs.google.com/document/d/1P3own-u2kCDQg67cmwGZV5tEvcThcXYPD7Gl3i-341M/edit?usp=sharing" },
+  { year: "2023", text: " IEEEXtreme 17.0 Coding competition, within the top 500 teams in the world" , link: "https://docs.google.com/document/d/1P3own-u2kCDQg67cmwGZV5tEvcThcXYPD7Gl3i-341M/edit?usp=sharing"},
+  { year: "2023", text: "Brainstorm Inter-University Biomedical Competition runners up", link: "https://docs.google.com/document/d/1P3own-u2kCDQg67cmwGZV5tEvcThcXYPD7Gl3i-341M/edit?usp=sharing" },
+  { year: "2022", text: "IESL Robogames robotics competition, runners up" , link: "https://docs.google.com/document/d/1P3own-u2kCDQg67cmwGZV5tEvcThcXYPD7Gl3i-341M/edit?usp=sharing"},
+  { year: "2018", text: "Col. Henry Steel Olcott Award for the best student, Dharmaraja College" , link: "https://docs.google.com/document/d/1P3own-u2kCDQg67cmwGZV5tEvcThcXYPD7Gl3i-341M/edit?usp=sharing"}
+];
+
+export const skills: Record<string, string[]> = {
+  Languages: ["Python", "C++", "C", "Assembly","Matlab"],
+  Frameworks: ["PyTorch", "scikit-learn", "JAX"],
+  Platforms: ["Arduino", "Raspberry Pi"],
+  Tools: ["Label Studio", "AutoCAD"],
+};
+export const volunteering: Entry[] = [
+  { title: "Awareness sessions ", org: " Multidisciplinary AI Research Center", period: "2025 - Present", points: [" Conducting AI awareness sessions organized by Multidisciplinary AI Research Center, for school children across Sri Lanka. "] },
+  { title: "workshops", org: "", period: "2024", points: ["Hands-on skill development workshop for school children in electronic circuit design"] },
+];
+
+export const extracurriculars: Entry[] = [
+  { title: " Programming Team Lead: IEEE Microwave Theory and Technology Society (MTTS) Student Branch", org: "University of Peradeniya", period: "2024 – 2025", points: [] },
+  { title: " Member: Music Society", org: "University of Peradeniya", period: "2022 – 2023", points: [] },
+];

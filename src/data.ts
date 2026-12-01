@@ -125,13 +125,12 @@ export const publications: Publication[] = [
 export const achievements: Achievement[] = [
   { year: "2026", text: " SLEMA Best Undergraduate Energy Research Project.", link: "https://drive.google.com/file/d/1qYeuCOOIvoO3_KokFjf5pP9uhomfIKPp/view" },
   { year: "2025", text: "Prof. E. F.Bartholomeusz Prize for the best engineering mathematics undergraduate project", link: "https://drive.google.com/file/d/10bWORjjfj3pDq2eKHvFnGfXqa1zG5E52/view" },
-  { year: "2025", text: "SLASSCOM National Ingenuity Award for the best undergraduate project in Central Province", link: "https://docs.google.com/document/d/1P3own-u2kCDQg67cmwGZV5tEvcThcXYPD7Gl3i-341M/edit?usp=sharing" },
-  { year: "2023", text: "Dr. Tilak Peiris Award for the best performance in the general programme in engineering" , link: "https://docs.google.com/document/d/1P3own-u2kCDQg67cmwGZV5tEvcThcXYPD7Gl3i-341M/edit?usp=sharing"},
+  { year: "2025", text: "SLASSCOM National Ingenuity Award for the best undergraduate project in Central Province", link: "https://drive.google.com/file/d/1RWF1TwKxWmA89lQzn8B-7MTfg8Unf2TN/view?usp=sharing" },
+  { year: "2023", text: "Dr. Tilak Peiris Award for the best performance in the general programme in engineering" , link: "https://drive.google.com/file/d/13I_eYZxXp7XrRtMgHS8oJfuOlHrTuo6G/view?usp=sharing"},
   { year: "2023", text: "Peradeniya University Alumni Association of New South Wales (PUAAN) Scholarship for the best performance in the general program in engineering", link: "https://drive.google.com/file/d/1nrb4cP_tvVW7ugJI8MMIacfFl68_RK5M/view" },
-  { year: "2023", text: " IEEEXtreme 17.0 Coding competition, within the top 500 teams in the world" , link: "https://docs.google.com/document/d/1P3own-u2kCDQg67cmwGZV5tEvcThcXYPD7Gl3i-341M/edit?usp=sharing"},
-  { year: "2023", text: "Brainstorm Inter-University Biomedical Competition runners up", link: "https://docs.google.com/document/d/1P3own-u2kCDQg67cmwGZV5tEvcThcXYPD7Gl3i-341M/edit?usp=sharing" },
-  { year: "2022", text: "IESL Robogames robotics competition, runners up" , link: "https://docs.google.com/document/d/1P3own-u2kCDQg67cmwGZV5tEvcThcXYPD7Gl3i-341M/edit?usp=sharing"},
-  { year: "2018", text: "Col. Henry Steel Olcott Award for the best student, Dharmaraja College" , link: "https://docs.google.com/document/d/1P3own-u2kCDQg67cmwGZV5tEvcThcXYPD7Gl3i-341M/edit?usp=sharing"},
+  { year: "2023", text: " IEEEXtreme 17.0 Coding competition, within the top 500 teams in the world" , link: "https://ieeextreme.org/ieeextreme-17-0-ranking/"},
+  { year: "2023", text: "Brainstorm Inter-University Biomedical Competition runners up", link: "https://drive.google.com/file/d/1WeeU3oi1quRptYlwjtAfGME-iMs_u3IU/view?usp=sharing" },
+  { year: "2022", text: "IESL Robogames robotics competition, runners up" , link: "https://drive.google.com/file/d/1hSOqdhqVjP35oxvvslu8-j1WazoQxNnP/view?usp=sharing"},
   { year: "2016", text: "National Mathematics Olympiad Finalist" , link: "https://drive.google.com/file/d/1ewpPuGLH_uGuPIgi_8IVpoqzzusDVe90/view"}
 ];
 

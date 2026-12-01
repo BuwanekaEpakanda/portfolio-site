@@ -62,7 +62,7 @@ export const projects: Project[] = [
     ],
     gallery: [
       {
-        src: "projects/project2.jpg",
+        src: "projects/project1_3.gif",
         caption: "Overview of the benchmark pipeline."
       },
       {

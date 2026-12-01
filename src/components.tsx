@@ -177,7 +177,7 @@ export function Timeline({ items, sub = false }: { items: Entry[]; sub?: boolean
               {e.links.map((l) => (
                 <a key={l.label} href={l.url} target="_blank" rel="noreferrer"
                   className="rounded-md border border-slate-300 px-3 py-1 text-sm font-medium text-slate-700 transition-colors hover:border-accent hover:text-accent">
-                  {l.label} ↗
+                  {l.label}
                 </a>
               ))}
             </div>

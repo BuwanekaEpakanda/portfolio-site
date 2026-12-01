@@ -166,7 +166,7 @@ export const ProjectDetail = () => {
         </div>
       )}
       <div className="mt-8 flex flex-wrap gap-2">{p.tags.map((t) => <span key={t} className="rounded bg-tint px-2 py-0.5 text-xs text-accent">{t}</span>)}</div>
-      {p.link && <a href={p.link} target="_blank" rel="noreferrer" className="mt-8 inline-block rounded-md border border-slate-300 px-4 py-2 text-sm font-medium transition-colors hover:border-accent hover:text-accent">View on GitHub ↗</a>}
+      {p.link && <a href={p.link} target="_blank" rel="noreferrer" className="mt-8 inline-block rounded-md border border-slate-300 px-4 py-2 text-sm font-medium transition-colors hover:border-accent hover:text-accent">View on GitHub</a>}
     </Page>
   );
 };

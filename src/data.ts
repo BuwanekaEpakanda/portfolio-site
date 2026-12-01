@@ -132,7 +132,7 @@ export const volunteering: Entry[] = [
   { title: "Served as Programming Team Lead of the IEEE Microwave Theory and Technology Society", org: " University of Peradeniya", period: "2024 - 2025", points: [ ],
       gallery: [ ],
   },
-  { title: "Memberof the Music Society", org: " University of Peradeniya ", period: "2022", points: [ ] },
+  { title: "Member of the Music Society", org: " University of Peradeniya ", period: "2022", points: [ ] },
 ];
 
 export const extracurriculars: Entry[] = [

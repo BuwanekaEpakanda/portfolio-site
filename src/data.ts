@@ -45,9 +45,10 @@ export const education: Entry[] = [
 ];
 
 export const experience: Entry[] = [
-  { title: "Research Assistant", org: "Multidisciplinary AI Research Center, University of Peradeniya", period: "August 2025- Present", points: ["Gen AI INRs: Creating novel activations and theoretical analysis for INRs", " Heritage AI: Old image restoration via generative models", " Digital Twins for Agrovoltaics: Creating digital twin framework for resource optimization in agrovoltaics"] },
-  { title: "Electrical and Electronic Engineer (Intern)", org: "TIEC Pvt. Ltd.", period: "August 2024 - October 2024", points: ["Radiology Information Systems (RIS): Research and development of predictive analytics tools for RIS", "Smart Agriculture: Research and development of IoT devices for smart agriculture."] },
-  { title: "Research Assistant (Intern)", org: "QBITS Battery Research Laboratory, CodeGen International Pvt. Ltd.", period: "August 2023 - October 2023", points: ["Control System for Flow Batteries: Design and implementation of a control system to control the fluid flow in Zinc-Bromide flow batteries."] },
+  { title: "Research Assistant", org: "Multidisciplinary AI Research Centre (MARC), Univeristy of Peradeniya", period: "August 2025- Present", points: ["Conduct research on plant modelling, computer-vision-based plant phenotyping, implicit neural representations and image restoration.", "Maintaining documentation of the research grant, including technical specifications, procurement plans, budget-related documents, progress reports, and supporting administrative materials.", "Mentoring Pre-University research assistants through teaching and providing research exposure."] },
+  { title: "Undergraduate Volunteer Researcher", org: "Multidisciplinary AI Research Centre (MARC), Univeristy of Peradeniya", period: "May 2023- August 2025", points: ["Conduct research on Agrivoltaics and Implicit Neural Reerpesentations."] },
+  { title: "Research and Development Engineer (Intern)", org: "TIEC Pvt. Ltd.", period: "August 2024- October 2024", points: [" Developing IoT systems for smart agriculture product design."] },
+  { title: "Research Assistant (Intern)", org: "CodeGen International Pvt. Ltd. , QBITS Battery Research Laboratory", period: "August 2023- October 2023", points: [" Developing a control system for Zinc-Bromide flow batteries."] },
 ];
 
 

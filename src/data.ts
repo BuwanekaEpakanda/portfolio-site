@@ -13,7 +13,7 @@ export const profile = {
   phone: "+94 76 264 5823",
   website: "https://",
   location: "Kandy, Sri Lanka",
-  photo: "profile.jpg",
+  photo: "Buwaneka.png",
   cvUrl: "https://drive.google.com/file/d/1ySHxP8mBA4jsLD5vghJ9kSHT9Lmpl7Ij/view?usp=sharing",
   links: { github: "https://github.com/BuwanekaEpakanda", scholar: "https://scholar.google.com/citations?user=oB29c1wAAAAJ&hl=en&authuser=3", linkedin: "www.linkedin.com/in/buwaneka-epakanda-b32101262", orcid: "https://orcid.org/0009-0004-1700-1656" },
   bio: [
@@ -78,14 +78,14 @@ export const projects: Project[] = [
     name: "Heritage AI",
     description: "Conduct research under an NVIDIA academic grant to restore and colourise historical Ceylon images in collaboration with historians and archaeologists.",
     tags: [ ],
-    image: "projects/project2.jpg",
+    image: "projects/Heritage_AI_1.jpeg",
     details: [
           "Curate archival albumen photographs and develop INR-based restoration and colourisation methods to recover and enhance historical visual information.",
           "Pursue the translation of this research into a commercially viable intellectual-property product."
         ],
         gallery: [
           {
-            src: "projects/project2.jpg",
+            src: "projects/Heritage_AI_2.jpeg",
             caption: "Overview of the benchmark pipeline."
           }
         ]
@@ -94,7 +94,7 @@ export const projects: Project[] = [
     name: "Agrivoltaics and Digital Twins for Agriculture",
     description: "Investigate tea growth at Sri Lanka’s first semi-transparent solar-PV Agrivoltaic site within a tea plantation.",
     tags: [ ],
-    image: "projects/project2.jpg",
+    image: "projects/Agrivoltaics_2.jpeg",
     details: [
               "Develop an integrated monitoring system that collects image and sensor Data to analyse the spatio-temporal growth patterns of Ceylon tea.",
               "Develop computer-vision-based phenotyping methods to continuously model Tea-shoot growth from image sequences.",
@@ -103,8 +103,12 @@ export const projects: Project[] = [
             ],
             gallery: [
               {
-                src: "projects/project2.jpg",
+                src: "projects/Agrivoltaics_1.jpeg",
                 caption: "Overview of the benchmark pipeline."
+              },
+              {
+                  src: "projects/Agrivoltaics_3.gif",
+                  caption: "Overview of the benchmark pipeline."
               }
             ]
   },

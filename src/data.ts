@@ -128,9 +128,9 @@ export const achievements: Achievement[] = [
 
 export const skills: Record<string, string[]> = {
   Languages: ["Python", "C++", "C", "Assembly","Matlab"],
-  Frameworks: ["PyTorch", "scikit-learn", "JAX"],
-  Platforms: ["Arduino", "Raspberry Pi"],
-  Tools: ["Label Studio", "AutoCAD"],
+  "Libraries/Software" : ["JAX", " PyTorch","scikit-learn", "NumPy", "Matplotlib", "AutoCAD", "Inkscape", "Webots Simulation"],
+  "Technical Skills" : ["Embedded Systems Design", "PCB Design, Soldering", "Camera Installation"],
+   Other: ["Documentation", "Technical specification writing", "procurement, budget planning"],
 };
 export const volunteering: Entry[] = [
   { title: "Awareness sessions ", org: " Multidisciplinary AI Research Center", period: "2025 - Present", points: [" Conducting AI awareness sessions organized by Multidisciplinary AI Research Center, for school children across Sri Lanka. "] },

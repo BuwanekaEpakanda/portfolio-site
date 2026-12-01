@@ -22,7 +22,7 @@ export const profile = {
     "My research spans theoretical analysis of INRs, INR-based image colourisation, and image-driven plant monitoring for agrivoltaic tea cultivation.",
     "I am interested in developing mathematically grounded learning methods that connect visual representation with practical problems in imaging and agriculture.",
   ],
-  interests: ["Implicit Representations", "Computer Vision", "Dynamical Systems", "Signal Processing"],
+  interests: ["Implicit Neural Representations", "Computer Vision", "Dynamical Systems", "Signal Processing", "Plant Phenotyping"],
 };
 
 export const education: Entry[] = [
@@ -111,7 +111,7 @@ export const publications: Publication[] = [
 ];
 
 export const achievements: Achievement[] = [
-  { year: "2026", text: " SLEMA Best Undergraduate Energy Research Project.", link: "https://drive.google.com/file/d/1qYeuCOOIvoO3_KokFjf5pP9uhomfIKPp/view" },
+  { year: "2026", text: " SLEMA Best Undergraduate Energy Research Project", link: "https://drive.google.com/file/d/1qYeuCOOIvoO3_KokFjf5pP9uhomfIKPp/view" },
   { year: "2025", text: "Prof. E. F.Bartholomeusz Prize for the best engineering mathematics undergraduate project", link: "https://drive.google.com/file/d/10bWORjjfj3pDq2eKHvFnGfXqa1zG5E52/view" },
   { year: "2025", text: "SLASSCOM National Ingenuity Award for the best undergraduate project in Central Province", link: "https://drive.google.com/file/d/1RWF1TwKxWmA89lQzn8B-7MTfg8Unf2TN/view?usp=sharing" },
   { year: "2023", text: "Dr. Tilak Peiris Award for the best performance in the general programme in engineering" , link: "https://drive.google.com/file/d/13I_eYZxXp7XrRtMgHS8oJfuOlHrTuo6G/view?usp=sharing"},
@@ -123,10 +123,10 @@ export const achievements: Achievement[] = [
 ];
 
 export const skills: Record<string, string[]> = {
-  Languages: ["Python", "C++", "C", "Assembly","Matlab"],
+  Programming: ["Python", "C++", "C", "Assembly","Matlab"],
   "Libraries/Software" : ["JAX", " PyTorch","scikit-learn", "NumPy", "Matplotlib", "AutoCAD", "Inkscape", "Webots Simulation"],
-  "Technical Skills" : ["Embedded Systems Design", "PCB Design, Soldering", "Camera Installation"],
-   Other: ["Documentation", "Technical specification writing", "procurement, budget planning"],
+  "Technical Skills" : ["Embedded Systems Design", "PCB Design", "Soldering", "Camera Installation"],
+   Other: ["Documentation", "Technical specification writing", "procurement", "budget planning"],
 };
 export const volunteering: Entry[] = [
   { title: "Served as Programming Team Lead of the IEEE Microwave Theory and Technology Society", org: " University of Peradeniya", period: "2024 - 2025", points: [ ],
@@ -136,8 +136,8 @@ export const volunteering: Entry[] = [
 ];
 
 export const extracurriculars: Entry[] = [
-  { title: " Programming Team Lead: IEEE Microwave Theory and Technology Society (MTTS) Student Branch", org: "University of Peradeniya", period: "2024", points: [] },
-  { title: " Conducted embedded-systems awareness sessions through Project Nanathambara", org: "Department of Computer Engineering University of Peradeniya", period: "2022 – 2024", points: [] },
+  { title: " Delivered hands-on workshops on electronic-circuit design through IEEE Women in Engineering (2024).", org: "", period: "2024", points: [] },
+  { title: " Conducted embedded-systems awareness sessions through Project Nanathambara", org: "Department of Computer Engineering University of Peradeniya", period: "2022 , 2024", points: [] },
   { title: " Conducted AI-awareness sessions for school students across Sri Lanka.", org: "Multidisciplinary AI Research Centre", period: "2025 – Present", points: [],
         gallery: [
                   { src: "projects/Experience_1.jpg", caption: "" },

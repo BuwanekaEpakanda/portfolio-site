@@ -31,13 +31,13 @@ export const highlights = [
 ];
 
 export const education: Entry[] = [
-  { title: "BSc.(Hons) in Electrical and Electronic Engineering", org: "Faculty of Engineering, University of Peradeniya, Sri Lanka", period: "March 2021- August 2025", points: ["Courses: Communication Theory, Advanced Signal Processing, Nonlinear Multi-variable Systems, Communication Systems, Digital Signal Processing, Optimization, Electromagnetic Theory, Power Systems", "GPA 4.0 / 4.0"],
+  { title: "BSc.(Hons) in Electrical and Electronic Engineering", org: "Faculty of Engineering, University of Peradeniya, Sri Lanka", period: "March 2021- August 2025", points: ["Courses: Communication Theory, Advanced Signal Processing, Nonlinear Multi-variable Systems, Communication Systems, Digital Signal Processing, Optimization, Electromagnetic Theory, Power Systems", "GPA 4.0 / 4.0", "Washington Accord accredited degree program"],
       links: [
           { label: "Transcript", url: "https://drive.google.com/file/d/1FBociqM6MZTU09279I0WeWqwvL1nyGU1/view" },
           { label: "Degree Certificate", url: "https://drive.google.com/file/d/1FIdX5Iv8QD0LY_MqZv59lCjX60XbZu8P/view" },
         ],
   },
-  { title: " G.C.E. Advanced Level Examination", org: "Physical Science Stream", period: "August 2019", points: ["Z-score: 2.7664", "National Rank 53/18000+", "Subjects: Combined Mathematics, Physics, Chemistry"],
+  { title: " G.C.E. Advanced Level Examination", org: "Physical Science Stream", period: "August 2019", points: ["Z-score: 2.7664", "Top 0.3% in the country.", "Subjects: Combined Mathematics, Physics, Chemistry"],
       links: [
             { label: "Credentials", url: "https://drive.google.com/file/d/1inK35ueRPsvZtEcjcckO37Co2Ht0l-dO/view" },
           ],

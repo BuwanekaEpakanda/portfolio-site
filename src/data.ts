@@ -74,7 +74,7 @@ export const projects: Project[] = [
         gallery: [
           {
             src: "projects/Heritage_AI_2.jpeg",
-            caption: "Overview of the benchmark pipeline."
+            caption: ""
           }
         ]
   },
@@ -92,11 +92,11 @@ export const projects: Project[] = [
             gallery: [
               {
                 src: "projects/Agrivoltaics_1.jpeg",
-                caption: "Overview of the benchmark pipeline."
+                caption: ""
               },
               {
                   src: "projects/Agrivoltaics_3.gif",
-                  caption: "Overview of the benchmark pipeline."
+                  caption: ""
               }
             ]
   },

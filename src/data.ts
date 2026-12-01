@@ -16,7 +16,7 @@ export const profile = {
   location: "Kandy, Sri Lanka",
   photo: "Buwaneka.png",
   cvUrl: "https://drive.google.com/drive/folders/1CjZ5QDGz7dSNei5QOW7INZ01QbRuexZA",
-  links: { github: "https://github.com/BuwanekaEpakanda", scholar: "https://scholar.google.com/citations?user=oB29c1wAAAAJ&hl=en&authuser=3", linkedin: "www.linkedin.com/in/buwaneka-epakanda-b32101262", orcid: "https://orcid.org/0009-0004-1700-1656" },
+  links: { github: "https://github.com/BuwanekaEpakanda", scholar: "https://scholar.google.com/citations?user=oB29c1wAAAAJ&hl=en&authuser=3", linkedin: "https://lk.linkedin.com/in/buwaneka-epakanda-b32101262", orcid: "https://orcid.org/0009-0004-1700-1656" },
   bio: [
     "Electrical and Electronic Engineering researcher working at the intersection of implicit neural representations, computational imaging, and computer vision.",
     "My research spans theoretical analysis of INRs, INR-based image colourisation, and image-driven plant monitoring for agrivoltaic tea cultivation.",

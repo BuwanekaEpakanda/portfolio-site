@@ -87,7 +87,7 @@ function Sidebar({ open, onClose }: { open: boolean; onClose: () => void }) {
   return (
     <>
       {open && <div className="fixed inset-0 z-40 bg-black/40 lg:hidden" onClick={onClose} />}
-      <aside className={`fixed inset-y-0 left-0 z-50 flex w-72 flex-col overflow-y-auto border-r border-slate-200 bg-white px-6 py-8 transition-transform lg:translate-x-0 lg:justify-center ${open ? "translate-x-0" : "-translate-x-full"}`}>
+      <aside className={`fixed inset-y-0 left-0 z-50 flex w-72 flex-col overflow-y-auto border-r border-slate-200 bg-white px-5 py-8 transition-transform lg:translate-x-0 lg:justify-center ${open ? "translate-x-0" : "-translate-x-full"}`}>
         <div className="flex flex-col items-center text-center">
           <Link to="/" className="flex flex-col items-center">
             <Avatar />

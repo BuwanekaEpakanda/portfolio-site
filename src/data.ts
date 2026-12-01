@@ -163,16 +163,13 @@ export const extracurriculars: Entry[] = [
 
 export const hobbies = [
   {
-    name: "Photography",
-    description: "I enjoy landscape and street photography, especially on weekend hikes.",
-    images: [
-      { src: "projects/project2.jpg", caption: "Sunrise at the lake." },
-      { src: "projects/project2.jpg", caption: "Street scene from a recent trip." },
-    ],
+    name: "Music",
+    description: "I enjoy recreating melodies on the mandolin, using a limited set of notes to approximate the sounds I hear—much like representing a signal as a combination of simpler components.",
+    images: [ ],
   },
   {
-    name: "Chess",
-    description: "I play casually and follow online tournaments.",
-    images: [{ src: "projects/project2.jpg", caption: "A friendly match with the club." }],
+    name: "Gardening",
+    description: "I enjoy watching plants grow, observing how small changes in their environment shape their development over time.",
+    images: [ ],
   },
 ];

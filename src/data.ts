@@ -160,3 +160,19 @@ export const extracurriculars: Entry[] = [
   { title: " Programming Team Lead: IEEE Microwave Theory and Technology Society (MTTS) Student Branch", org: "University of Peradeniya", period: "2024", points: [] },
   { title: " Conducted embedded-systems awareness sessions through Project Nanathambara", org: "Department of Computer Engineering University of Peradeniya", period: "2022 – 2024", points: [] },
 ];
+
+export const hobbies = [
+  {
+    name: "Photography",
+    description: "I enjoy landscape and street photography, especially on weekend hikes.",
+    images: [
+      { src: "projects/project2.jpg", caption: "Sunrise at the lake." },
+      { src: "projects/project2.jpg", caption: "Street scene from a recent trip." },
+    ],
+  },
+  {
+    name: "Chess",
+    description: "I play casually and follow online tournaments.",
+    images: [{ src: "projects/project2.jpg", caption: "A friendly match with the club." }],
+  },
+];

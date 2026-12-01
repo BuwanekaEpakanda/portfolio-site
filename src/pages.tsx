@@ -1,6 +1,6 @@
 import { Page, Timeline } from "./components";
 import type { ReactNode } from "react";
-import { profile, education, experience, projects, publications, achievements, skills, volunteering, extracurriculars } from "./data";
+import { profile, education, experience, projects, publications, achievements, skills, volunteering, extracurriculars, hobbies } from "./data";
 import { Link, useParams } from "react-router-dom";
 
 const Block = ({ title, children }: { title: string; children: ReactNode }) => (
@@ -106,6 +106,28 @@ export const BeyondResearch = () => (
                   <figure key={g.src}>
                     <img src={g.src} alt={g.caption} loading="lazy"
                       onError={(ev) => (ev.currentTarget.style.display = "none")}
+                      className="aspect-video w-full rounded-lg border border-slate-200 object-cover" />
+                    <figcaption className="mt-1 text-sm text-slate-500">{g.caption}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            )}
+          </article>
+        ))}
+      </div>
+    </Block>
+    <Block title="Hobbies">
+      <div className="space-y-6">
+        {hobbies.map((h) => (
+          <article key={h.name} className="rounded-lg border border-slate-200 p-5">
+            <h3 className="font-semibold">{h.name}</h3>
+            <p className="mt-1 text-slate-700">{h.description}</p>
+            {h.images && (
+              <div className="mt-4 grid gap-4 sm:grid-cols-2">
+                {h.images.map((g) => (
+                  <figure key={g.src}>
+                    <img src={g.src} alt={g.caption} loading="lazy"
+                      onError={(e) => (e.currentTarget.style.display = "none")}
                       className="aspect-video w-full rounded-lg border border-slate-200 object-cover" />
                     <figcaption className="mt-1 text-sm text-slate-500">{g.caption}</figcaption>
                   </figure>

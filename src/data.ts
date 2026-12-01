@@ -53,19 +53,17 @@ export const experience: Entry[] = [
 
 export const projects: Project[] = [
   {
-    name: "GenAI INRs: (Work in progress)",
+    name: "GenAI INRs",
     description: "The project focuses on developing novel activations and theoretical explanations to mitigate a common phenomenon observed in neural networks, known as the spectral bias.",
-    tags: [
-      "Spectral Bias",
-      "Chebyshev Polynomials",
-      "Complex Sinusoidal Modulation",
-      "Complex Valued Neural Networks",
-      "Neural Tangent Kernel"
-    ],
+    tags: [ ],
     link: "https://cosmo-inr.github.io/",
     image: "/projects/project2.jpg",
     details: [
-      "First paragraph with the background and motivation of the project."
+      "Investigate the theoretical foundations of implicit neural representations, focusing on spectral bias and delayed learning of high-frequency information.",
+      " Show that the symmetry of common activation functions restricts their Chebyshev expansions to predominantly odd or even components, contributing to high-frequency attenuation.",
+      "Develop COSMO-INR, which introduces complex sinusoidal modulation to preserve both components and improve signal representation and inverse-problem modelling.",
+      " Lead an ICLR 2026 publication as part of the first fully Sri Lankan-affiliated research group to publish at a top-tier AI conference.",
+      "Extend the research towards coordinate scaling, branch-specialised spectral decomposition, and delayed-learning phenomena in INR optimisation."
     ],
     gallery: [
       {
@@ -83,25 +81,40 @@ export const projects: Project[] = [
     ]
   },
   {
-    name: "Heritage AI: (Work in progress)",
+    name: "Heritage AI",
     description: "This project, funded by NVIDIA, focuses on restoring old images via generative AI using implicit neural representations and diffusion models.",
-    tags: [
-      "Image Denoising",
-      "Image Super-resolution",
-      "Colorization"
-    ],
-    image: "/projects/project2.jpg"
+    tags: [ ],
+    image: "/projects/project2.jpg",
+    details: [
+          "Conduct research under an NVIDIA academic grant to restore and colourise historical Ceylon images in collaboration with historians and archaeologists.",
+          "Curate archival albumen photographs and develop INR-based restoration and colourisation methods to recover and enhance historical visual information.",
+          "Pursue the translation of this research into a commercially viable intellectual-property product."
+        ],
+        gallery: [
+          {
+            src: "/projects/project1_1.jpg",
+            caption: "Overview of the benchmark pipeline."
+          }
+        ]
   },
   {
-    name: "Digital Twin Framework for Agrovoltaics: (Work in progress)",
+    name: "Digital Twin Framework for Agrovoltaics",
     description: "Use computer vision to extract growth parameters of different crops via image segmentation. Modeling the growth by learning the non-linear mapping between the growth parameters and environmental conditions in an agrovoltaic site. Using digital twins to provide feedback to optimize the use of resources.",
-    tags: [
-      "Image Segmentation",
-      "Neural Differential Equations",
-      "Stochastic Processes",
-      "Digital Twins"
-    ]
-  }
+    tags: [ ],
+    details: [
+              "Investigate tea growth at Sri Lanka’s first semi-transparent solar-PV Agrivoltaic site within a tea plantation.",
+              "Develop an integrated monitoring system that collects image and sensor Data to analyse the spatio-temporal growth patterns of Ceylon tea.",
+              " Develop computer-vision-based phenotyping methods to continuously model Tea-shoot growth from image sequences.",
+              "Contribute to acquiring a national research grant to develop digital-twin technologies for agriculture and promote optimal resource utilisation.",
+              " Expand the research infrastructure through controlled growth chambers and outdoor monitoring systems in collaboration with crop-science and botany researchers."
+            ],
+            gallery: [
+              {
+                src: "/projects/project1_1.jpg",
+                caption: "Overview of the benchmark pipeline."
+              }
+            ]
+  },
 ];
 
 

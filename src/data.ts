@@ -130,22 +130,19 @@ export const skills: Record<string, string[]> = {
 };
 export const volunteering: Entry[] = [
   { title: "Served as Programming Team Lead of the IEEE Microwave Theory and Technology Society", org: " University of Peradeniya", period: "2024 - 2025", points: [ ],
-      gallery: [
-          { src: "projects/project2.jpg", caption: "Teaching a weekend computing class." },
-          { src: "projects/project2.jpg", caption: "Coding workshop with 40 students." },
-        ],
+      gallery: [ ],
   },
   { title: "Memberof the Music Society", org: " University of Peradeniya ", period: "2022", points: [ ] },
 ];
 
 export const extracurriculars: Entry[] = [
-  { title: " Conducted AI-awareness sessions for school students across Sri Lanka.", org: "Multidisciplinary AI Research Centre", period: "2025 – Present", points: [],
-      gallery: [
-                { src: "projects/project2.jpg", caption: "Teaching a weekend computing class." },
-              ],
-  },
   { title: " Programming Team Lead: IEEE Microwave Theory and Technology Society (MTTS) Student Branch", org: "University of Peradeniya", period: "2024", points: [] },
   { title: " Conducted embedded-systems awareness sessions through Project Nanathambara", org: "Department of Computer Engineering University of Peradeniya", period: "2022 – 2024", points: [] },
+  { title: " Conducted AI-awareness sessions for school students across Sri Lanka.", org: "Multidisciplinary AI Research Centre", period: "2025 – Present", points: [],
+        gallery: [
+                  { src: "projects/Experience_1.jpg", caption: "" },
+                ],
+    },
 ];
 
 export const hobbies: Hobby[] = [

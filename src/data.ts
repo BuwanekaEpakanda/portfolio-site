@@ -52,27 +52,14 @@ export const projects: Project[] = [
     description: "Investigate the theoretical foundations of implicit neural representations, focusing on spectral bias and delayed learning of high-frequency information.",
     tags: [ ],
     link: "https://cosmo-inr.github.io/",
-    image: "projects/project2.jpg",
+    image: "projects/INR_1.jpeg",
     details: [
       " Show that the symmetry of common activation functions restricts their Chebyshev expansions to predominantly odd or even components, contributing to high-frequency attenuation.",
       "Develop COSMO-INR, which introduces complex sinusoidal modulation to preserve both components and improve signal representation and inverse-problem modelling.",
       " Lead an ICLR 2026 publication as part of the first fully Sri Lankan-affiliated research group to publish at a top-tier AI conference.",
       "Extend the research towards coordinate scaling, branch-specialised spectral decomposition, and delayed-learning phenomena in INR optimisation."
     ],
-    gallery: [
-      {
-        src: "projects/project1_3.gif",
-        caption: "Overview of the benchmark pipeline."
-      },
-      {
-        src: "projects/project2.jpg",
-        caption: "Accuracy under increasing dataset shift."
-      },
-      {
-        src: "projects/project2.jpg",
-        caption: "Accuracy under increasing dataset shift."
-      }
-    ]
+    gallery: [ ]
   },
   {
     name: "Heritage AI",

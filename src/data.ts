@@ -11,10 +11,10 @@ export const profile = {
   email: "e19101@eng.pdn.ac.lk",
   email2: "buwaabepakanda@gmail.com",
   phone: "+94 76 264 5823",
-  website: "https://",
+  website: "https://pdnmarc.github.io/",
   location: "Kandy, Sri Lanka",
   photo: "Buwaneka.png",
-  cvUrl: "https://drive.google.com/file/d/1ySHxP8mBA4jsLD5vghJ9kSHT9Lmpl7Ij/view?usp=sharing",
+  cvUrl: "https://drive.google.com/drive/folders/1CjZ5QDGz7dSNei5QOW7INZ01QbRuexZA",
   links: { github: "https://github.com/BuwanekaEpakanda", scholar: "https://scholar.google.com/citations?user=oB29c1wAAAAJ&hl=en&authuser=3", linkedin: "www.linkedin.com/in/buwaneka-epakanda-b32101262", orcid: "https://orcid.org/0009-0004-1700-1656" },
   bio: [
     "Electrical and Electronic Engineering researcher working at the intersection of implicit neural representations, computational imaging, and computer vision.",

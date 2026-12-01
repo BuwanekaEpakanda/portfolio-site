@@ -146,11 +146,12 @@ export const skills: Record<string, string[]> = {
    Other: ["Documentation", "Technical specification writing", "procurement, budget planning"],
 };
 export const volunteering: Entry[] = [
-  { title: "Awareness sessions ", org: " Multidisciplinary AI Research Center", period: "2025 - Present", points: [" Conducting AI awareness sessions organized by Multidisciplinary AI Research Center, for school children across Sri Lanka. "] },
-  { title: "workshops", org: "", period: "2024", points: ["Hands-on skill development workshop for school children in electronic circuit design"] },
+  { title: "Served as Programming Team Lead of the IEEE Microwave Theory and Technology Society", org: " University of Peradeniya", period: "2024 - 2025", points: [ ] },
+  { title: "Memberof the Music Society", org: " University of Peradeniya ", period: "2022", points: [ ] },
 ];
 
 export const extracurriculars: Entry[] = [
-  { title: " Programming Team Lead: IEEE Microwave Theory and Technology Society (MTTS) Student Branch", org: "University of Peradeniya", period: "2024 – 2025", points: [] },
-  { title: " Member: Music Society", org: "University of Peradeniya", period: "2022 – 2023", points: [] },
+  { title: " Conducted AI-awareness sessions for school students across Sri Lanka.", org: "Multidisciplinary AI Research Centre", period: "2025 – Present", points: [] },
+  { title: " Programming Team Lead: IEEE Microwave Theory and Technology Society (MTTS) Student Branch", org: "University of Peradeniya", period: "2024", points: [] },
+  { title: " Conducted embedded-systems awareness sessions through Project Nanathambara", org: "Department of Computer Engineering University of Peradeniya", period: "2022 – 2024", points: [] },
 ];

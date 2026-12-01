@@ -11,10 +11,10 @@ export const profile = {
   email: "e19101@eng.pdn.ac.lk",
   email2: "buwaabepakanda@gmail.com",
   phone: "+94 76 264 5823",
-  website: "https://pdnmarc.github.io/",
+  website: "https://",
   location: "Kandy, Sri Lanka",
   photo: "Buwaneka.png",
-  cvUrl: "https://drive.google.com/drive/folders/1CjZ5QDGz7dSNei5QOW7INZ01QbRuexZA",
+  cvUrl: "https://drive.google.com/file/d/1ySHxP8mBA4jsLD5vghJ9kSHT9Lmpl7Ij/view?usp=sharing",
   links: { github: "https://github.com/BuwanekaEpakanda", scholar: "https://scholar.google.com/citations?user=oB29c1wAAAAJ&hl=en&authuser=3", linkedin: "www.linkedin.com/in/buwaneka-epakanda-b32101262", orcid: "https://orcid.org/0009-0004-1700-1656" },
   bio: [
     "Electrical and Electronic Engineering researcher working at the intersection of implicit neural representations, computational imaging, and computer vision.",
@@ -163,11 +163,16 @@ export const extracurriculars: Entry[] = [
 
 export const hobbies = [
   {
-    name: "Music",
-    description: " I enjoy recreating melodies on the mandolin, using a limited set of notes to approximate the sounds I hear—much like representing a signal as a combination of simpler components.",
+    name: "Photography",
+    description: "I enjoy landscape and street photography, especially on weekend hikes.",
+    images: [
+      { src: "projects/project2.jpg", caption: "Sunrise at the lake." },
+      { src: "projects/project2.jpg", caption: "Street scene from a recent trip." },
+    ],
   },
   {
-    name: "Gardening",
-    description: "I enjoy watching plants grow, observing how small changes in their environment shape their development over time.",
+    name: "Chess",
+    description: "I play casually and follow online tournaments.",
+    images: [{ src: "projects/project2.jpg", caption: "A friendly match with the club." }],
   },
 ];

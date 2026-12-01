@@ -53,7 +53,7 @@ export const experience: Entry[] = [
 
 export const projects: Project[] = [
   {
-    name: "GenAI INRs",
+    name: " Implicit Neural Representations (INRs)",
     description: "The project focuses on developing novel activations and theoretical explanations to mitigate a common phenomenon observed in neural networks, known as the spectral bias.",
     tags: [ ],
     link: "https://cosmo-inr.github.io/",
@@ -98,7 +98,7 @@ export const projects: Project[] = [
         ]
   },
   {
-    name: "Digital Twin Framework for Agrovoltaics",
+    name: "Agrivoltaics and Digital Twins for Agriculture",
     description: "Use computer vision to extract growth parameters of different crops via image segmentation. Modeling the growth by learning the non-linear mapping between the growth parameters and environmental conditions in an agrovoltaic site. Using digital twins to provide feedback to optimize the use of resources.",
     tags: [ ],
     details: [

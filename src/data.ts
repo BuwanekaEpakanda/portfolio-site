@@ -3,6 +3,7 @@ export interface Entry { title: string; org: string; period: string; points: str
 export interface Project { name: string; description: string; tags: string[]; link?: string; image?: string; details?: string[]; gallery?: { src: string; caption: string }[]; }
 export interface Publication { title: string; authors: string; venue: string; year: number; status: "Published" | "Under review" | "Accepted"; link?: string; }
 export interface Achievement { year: string; text: string; link?: string; }
+export interface Hobby { name: string; description: string; images?: { src: string; caption: string }[]; }
 
 export const profile = {
   name: "Buwaneka Epakanda",
@@ -148,7 +149,7 @@ export const extracurriculars: Entry[] = [
   { title: " Conducted embedded-systems awareness sessions through Project Nanathambara", org: "Department of Computer Engineering University of Peradeniya", period: "2022 – 2024", points: [] },
 ];
 
-export const hobbies = [
+export const hobbies: Hobby[] = [
   {
     name: "Music",
     description: "I enjoy recreating melodies on the mandolin, using a limited set of notes to approximate the sounds I hear—much like representing a signal as a combination of simpler components.",

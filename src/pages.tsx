@@ -91,7 +91,7 @@ export const Achievements = () => (
 
 export const BeyondResearch = () => (
   <Page title="Beyond Research">
-    <p className="max-w-xl text-slate-700">Outside the lab, I give back to the community and stay active in clubs and societies.</p>
+    <p className="max-w-xl text-slate-700"></p>
     <Block title="Leadership and Community Engagement"><Timeline items={volunteering} sub /></Block>
     <Block title="Extracurricular Activities">
       <div className="grid gap-5 sm:grid-cols-2">

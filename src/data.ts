@@ -142,7 +142,6 @@ export const extracurriculars: Entry[] = [
   { title: " Conducted AI-awareness sessions for school students across Sri Lanka.", org: "Multidisciplinary AI Research Centre", period: "2025 – Present", points: [],
       gallery: [
                 { src: "projects/project2.jpg", caption: "Teaching a weekend computing class." },
-                { src: "projects/project2.jpg", caption: "Coding workshop with 40 students." },
               ],
   },
   { title: " Programming Team Lead: IEEE Microwave Theory and Technology Society (MTTS) Student Branch", org: "University of Peradeniya", period: "2024", points: [] },

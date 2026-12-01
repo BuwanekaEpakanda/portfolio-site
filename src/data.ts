@@ -1,5 +1,5 @@
 // Edit content
-export interface Entry { title: string; org: string; period: string; points: string[]; links?: { label: string; url: string }[]; }
+export interface Entry { title: string; org: string; period: string; points: string[]; links?: { label: string; url: string }[]; gallery?: { src: string; caption: string }[]; }
 export interface Project { name: string; description: string; tags: string[]; link?: string; image?: string; details?: string[]; gallery?: { src: string; caption: string }[]; }
 export interface Publication { title: string; authors: string; venue: string; year: number; status: "Published" | "Under review" | "Accepted"; link?: string; }
 export interface Achievement { year: string; text: string; link?: string; }
@@ -141,12 +141,22 @@ export const skills: Record<string, string[]> = {
    Other: ["Documentation", "Technical specification writing", "procurement, budget planning"],
 };
 export const volunteering: Entry[] = [
-  { title: "Served as Programming Team Lead of the IEEE Microwave Theory and Technology Society", org: " University of Peradeniya", period: "2024 - 2025", points: [ ] },
+  { title: "Served as Programming Team Lead of the IEEE Microwave Theory and Technology Society", org: " University of Peradeniya", period: "2024 - 2025", points: [ ],
+      gallery: [
+          { src: "projects/project2.jpg", caption: "Teaching a weekend computing class." },
+          { src: "projects/project2.jpg", caption: "Coding workshop with 40 students." },
+        ],
+  },
   { title: "Memberof the Music Society", org: " University of Peradeniya ", period: "2022", points: [ ] },
 ];
 
 export const extracurriculars: Entry[] = [
-  { title: " Conducted AI-awareness sessions for school students across Sri Lanka.", org: "Multidisciplinary AI Research Centre", period: "2025 – Present", points: [] },
+  { title: " Conducted AI-awareness sessions for school students across Sri Lanka.", org: "Multidisciplinary AI Research Centre", period: "2025 – Present", points: [],
+      gallery: [
+                { src: "projects/project2.jpg", caption: "Teaching a weekend computing class." },
+                { src: "projects/project2.jpg", caption: "Coding workshop with 40 students." },
+              ],
+  },
   { title: " Programming Team Lead: IEEE Microwave Theory and Technology Society (MTTS) Student Branch", org: "University of Peradeniya", period: "2024", points: [] },
   { title: " Conducted embedded-systems awareness sessions through Project Nanathambara", org: "Department of Computer Engineering University of Peradeniya", period: "2022 – 2024", points: [] },
 ];

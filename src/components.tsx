@@ -160,6 +160,18 @@ export function Timeline({ items, sub = false }: { items: Entry[]; sub?: boolean
           </div>
           <p className="text-accent">{e.org}</p>
           <ul className="mt-2 list-disc space-y-1 pl-5 text-slate-700">{e.points.map((p) => <li key={p}>{p}</li>)}</ul>
+          {e.gallery && (
+            <div className="mt-4 grid gap-4 sm:grid-cols-2">
+              {e.gallery.map((g) => (
+                <figure key={g.src}>
+                  <img src={g.src} alt={g.caption} loading="lazy"
+                    onError={(ev) => (ev.currentTarget.style.display = "none")}
+                    className="aspect-video w-full rounded-lg border border-slate-200 object-cover" />
+                  <figcaption className="mt-1 text-sm text-slate-500">{g.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+          )}
           {e.links && (
             <div className="mt-3 flex flex-wrap gap-2">
               {e.links.map((l) => (

@@ -100,6 +100,18 @@ export const BeyondResearch = () => (
             <h3 className="font-semibold">{a.title}</h3>
             <p className="text-sm text-accent">{a.org} · {a.period}</p>
             <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-700">{a.points.map((x) => <li key={x}>{x}</li>)}</ul>
+            {a.gallery && (
+              <div className="mt-4 grid gap-4">
+                {a.gallery.map((g) => (
+                  <figure key={g.src}>
+                    <img src={g.src} alt={g.caption} loading="lazy"
+                      onError={(ev) => (ev.currentTarget.style.display = "none")}
+                      className="aspect-video w-full rounded-lg border border-slate-200 object-cover" />
+                    <figcaption className="mt-1 text-sm text-slate-500">{g.caption}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            )}
           </article>
         ))}
       </div>

@@ -1,6 +1,6 @@
 import { Page, Timeline } from "./components";
 import type { ReactNode } from "react";
-import { profile, highlights, education, experience, projects, publications, achievements, skills, volunteering, extracurriculars } from "./data";
+import { profile, education, experience, projects, publications, achievements, skills, volunteering, extracurriculars } from "./data";
 import { Link, useParams } from "react-router-dom";
 
 const Block = ({ title, children }: { title: string; children: ReactNode }) => (
@@ -17,16 +17,6 @@ export const About = () => (
         {profile.interests.map((i) => <span key={i} className="rounded-full bg-tint px-3 py-1 text-sm text-accent">{i}</span>)}
       </div>
     </div>
-    <Block title="Highlights">
-      <dl className="grid grid-cols-2 gap-4 sm:grid-cols-4">
-        {highlights.map((h) => (
-          <div key={h.label} className="rounded-lg border border-emerald-100 bg-tint p-4">
-            <dd className="font-serif text-4xl font-semibold text-accent">{h.value}</dd>
-            <dt className="text-sm text-slate-600">{h.label}</dt>
-          </div>
-        ))}
-      </dl>
-    </Block>
     <Block title="Education"><Timeline items={education} sub /></Block>
     <Block title="Experience"><Timeline items={experience} sub /></Block>
     <Block title="Skills">

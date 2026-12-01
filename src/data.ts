@@ -24,12 +24,6 @@ export const profile = {
   interests: ["Implicit Representations", "Computer Vision", "Dynamical Systems", "Signal Processing"],
 };
 
-export const highlights = [
-  { value: "5", label: "Publications" },
-  { value: "4", label: "Research projects" },
-  { value: "3", label: "Awards" },
-];
-
 export const education: Entry[] = [
   { title: "BSc.(Hons) in Electrical and Electronic Engineering", org: "Faculty of Engineering, University of Peradeniya, Sri Lanka", period: "March 2021- August 2025", points: ["Courses: Communication Theory, Advanced Signal Processing, Nonlinear Multi-variable Systems, Communication Systems, Digital Signal Processing, Optimization, Electromagnetic Theory, Power Systems", "GPA 4.0 / 4.0", "Washington Accord accredited degree program"],
       links: [

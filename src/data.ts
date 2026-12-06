@@ -62,22 +62,7 @@ export const projects: Project[] = [
     ],
     gallery: [ ]
   },
-  {
-    name: "Heritage AI",
-    description: "Conduct research under an NVIDIA academic grant to restore and colourise historical Ceylon images in collaboration with historians and archaeologists.",
-    tags: [ ],
-    image: "projects/Heritage_AI_1.jpeg",
-    details: [
-          "Curate archival albumen photographs and develop INR-based restoration and colourisation methods to recover and enhance historical visual information.",
-          "Pursue the translation of this research into a commercially viable intellectual-property product."
-        ],
-        gallery: [
-          {
-            src: "projects/Heritage_AI_2.jpeg",
-            caption: ""
-          }
-        ]
-  },
+
   {
     name: "Agrivoltaics and Digital Twins for Agriculture",
     description: "Investigate tea growth at Sri Lanka’s first semi-transparent solar-PV Agrivoltaic site within a tea plantation.",
@@ -99,6 +84,23 @@ export const projects: Project[] = [
                   caption: ""
               }
             ]
+  },
+
+  {
+      name: "Heritage AI",
+      description: "Conduct research under an NVIDIA academic grant to restore and colourise historical Ceylon images in collaboration with historians and archaeologists.",
+      tags: [ ],
+      image: "projects/Heritage_AI_1.jpeg",
+      details: [
+            "Curate archival albumen photographs and develop INR-based restoration and colourisation methods to recover and enhance historical visual information.",
+            "Pursue the translation of this research into a commercially viable intellectual-property product."
+          ],
+          gallery: [
+            {
+              src: "projects/Heritage_AI_2.jpeg",
+              caption: ""
+            }
+          ]
   },
 ];
 

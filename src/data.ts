@@ -38,7 +38,7 @@ export const education: Entry[] = [
           { label: "Degree Certificate", url: "https://drive.google.com/file/d/1FIdX5Iv8QD0LY_MqZv59lCjX60XbZu8P/view" },
         ],
   },
-  { title: " G.C.E. Advanced Level Examination", org: "Physical Science Stream", period: "August 2019", points: ["Z-score: 2.7664", "Top 0.3% in the country.", "Subjects: Combined Mathematics, Physics, Chemistry"],
+  { title: " G.C.E. Advanced Level Examination", org: "Physical Science Stream", period: "August 2019", points: ["Z-score: 2.7664", "Subjects: Combined Mathematics, Physics, Chemistry"],
       links: [
             { label: "Credentials", url: "https://drive.google.com/file/d/1inK35ueRPsvZtEcjcckO37Co2Ht0l-dO/view" },
           ],

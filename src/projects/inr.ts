@@ -3,7 +3,7 @@ import type { Project } from "../data";
 export const inr : Project = {
     name: " Implicit Neural Representations (INRs)",
     description: "Why do neural networks learn some parts of a signal before others? This project explores how implicit neural representations (INRs) learn fine details and develops methods to recover those details from incomplete measurements. It includes COSMO-INR, accepted at ICLR 2026.",
-    tags: [ "Spectral Bias", "Chebyshev Polynomials", "Learning Theory" ],
+    tags: [ "Spectral Bias", "Chebyshev Polynomials", "Specialised Learning" ,"Learning Dynamics" ],
     //link: "https://cosmo-inr.github.io/",
     image: "projects/inr/INR_1.jpeg",
     details: [
@@ -24,6 +24,7 @@ export const inr : Project = {
             { type: "paragraph", text: "The activation function influences which frequencies an implicit neural representation (INR) can learn. A Chebyshev expansion makes this effect visible. When the input is a sinusoid, each Chebyshev term produces an integer harmonic of the input frequency, and its coefficient determines the strength of that harmonic. Small or zero coefficients therefore limit the range of frequencies that a single activation can produce strongly."},
             { type: "paragraph", text: "The analysis showed that symmetry restricts the harmonic content of several common activation functions. Odd activations produce only odd harmonics, while even activations produce only even harmonics, apart from a possible constant term. Interactions across layers can generate additional frequencies, but the suppression of one set of harmonics at the activation level can contribute to spectral attenuation, making some signal details harder to represent."},
             { type: "paragraph", text: "COSMO-INR addresses this limitation through complex sinusoidal modulation. The resulting activation retains both odd and even components in its Chebyshev expansion, broadening the range of harmonics available to the network and improving its ability to represent fine signal details."},
+            { type: "image", src: "projects/inr/INR_2_ICLR_Poster.png", caption: "COSMO-INR (ICLR 2026)"},
 
             // coordinate scaling and branch specialisation
             { type: "heading", text: "Coordinate Scaling and Branch Specialisation" },
@@ -33,7 +34,7 @@ export const inr : Project = {
             // INR learning
             { type: "heading", text: "Understanding How INRs Learn"},
             { type: "paragraph", text: "During training, some signal components are fitted early, while others begin to improve only after a period of little progress. This delayed learning can slow convergence. Ongoing research tests whether signal complexity and the network’s learning dynamics explain when this delay occurs and which frequency components are affected."},
-
+            { type: "image", src: "projects/inr/INR_03_CoreINR.png", caption: "Change in the delayed learnign dynamics of the INR in audio signal representation."},
             
     ]
 

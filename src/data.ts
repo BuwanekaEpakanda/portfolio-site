@@ -1,6 +1,12 @@
+import { hai } from "./projects/hai";
+import { inr } from "./projects/inr";
+import { agrivoltaic } from "./projects/agrivoltaic";
+
 // Edit content
-export interface Entry { title: string; org: string; period: string; points: string[]; links?: { label: string; url: string }[]; gallery?: { src: string; caption: string }[]; }
-export interface Project { name: string; description: string; tags: string[]; link?: string; image?: string; details?: string[]; gallery?: { src: string; caption: string }[]; }
+export interface Entry { title: string; org: string; period: string; points: string[]; links?: { label: string; url: string }[]; gallery?: { src: string; caption: string }[];}
+// export interface Project { name: string; description: string; tags: string[]; link?: string; image?: string; details?: string[]; gallery?: { src: string; caption: string }[]; }
+
+export interface Project { name: string; description: string; tags: string[]; link?: string; image?: string; details?: string[]; gallery?: { src: string; caption: string }[]; content?: (  | { type: "heading"; text: string } | { type: "paragraph"; text: string } | { type: "image"; src: string; caption: string } | { type: "image-row"; images: { src: string; caption: string }[] } )[];}
 export interface Publication { title: string; authors: string; venue: string; year: number; status: "Published" | "Under review" | "Accepted"; link?: string; }
 export interface Achievement { year: string; text: string; link?: string; }
 export interface Hobby { name: string; description: string; images?: { src: string; caption: string }[]; }
@@ -48,60 +54,9 @@ export const experience: Entry[] = [
 
 
 export const projects: Project[] = [
-  {
-    name: " Implicit Neural Representations (INRs)",
-    description: "Investigate the theoretical foundations of implicit neural representations, focusing on spectral bias and delayed learning of high-frequency information.",
-    tags: [ ],
-    link: "https://cosmo-inr.github.io/",
-    image: "projects/INR_1.jpeg",
-    details: [
-      " Show that the symmetry of common activation functions restricts their Chebyshev expansions to predominantly odd or even components, contributing to high-frequency attenuation.",
-      "Develop COSMO-INR, which introduces complex sinusoidal modulation to preserve both components and improve signal representation and inverse-problem modelling.",
-      " Co-author an ICLR 2026 publication as part of the first fully Sri Lankan-affiliated research group to publish at a top-tier AI conference.",
-      "Extend the research towards coordinate scaling, branch-specialised spectral decomposition, and delayed-learning phenomena in INR optimisation."
-    ],
-    gallery: [ ]
-  },
-
-  {
-    name: "Agrivoltaics and Digital Twins for Agriculture",
-    description: "Investigate tea growth at Sri Lanka’s first semi-transparent solar-PV Agrivoltaic site within a tea plantation.",
-    tags: [ ],
-    image: "projects/Agrivoltaics_2.jpeg",
-    details: [
-              "Develop an integrated monitoring system that collects image and sensor Data to analyse the spatio-temporal growth patterns of Ceylon tea.",
-              "Develop computer-vision-based phenotyping methods to continuously model Tea-shoot growth from image sequences.",
-              "Contribute to acquiring a national research grant to develop digital-twin technologies for agriculture and promote optimal resource utilisation.",
-              " Expand the research infrastructure through controlled growth chambers and outdoor monitoring systems in collaboration with crop-science and botany researchers."
-            ],
-            gallery: [
-              {
-                src: "projects/Agrivoltaics_1.jpeg",
-                caption: ""
-              },
-              {
-                  src: "projects/Agrivoltaics_3.gif",
-                  caption: ""
-              }
-            ]
-  },
-
-  {
-      name: "Heritage AI",
-      description: "Conduct research under an NVIDIA academic grant to restore and colourise historical Ceylon images in collaboration with historians and archaeologists.",
-      tags: [ ],
-      image: "projects/Heritage_AI_1.jpeg",
-      details: [
-            "Curate archival albumen photographs and develop INR-based restoration and colourisation methods to recover and enhance historical visual information.",
-            "Pursue the translation of this research into a commercially viable intellectual-property product."
-          ],
-          gallery: [
-            {
-              src: "projects/Heritage_AI_2.jpeg",
-              caption: ""
-            }
-          ]
-  },
+  inr,
+  agrivoltaic,
+  hai
 ];
 
 
@@ -142,7 +97,7 @@ export const extracurriculars: Entry[] = [
   { title: " Conducted embedded-systems awareness sessions through Project Nanathambara", org: "Department of Computer Engineering University of Peradeniya", period: "2022 , 2024", points: [] },
   { title: " Conducted AI-awareness sessions for school students across Sri Lanka.", org: "Multidisciplinary AI Research Centre", period: "2025 – Present", points: [],
         gallery: [
-                  { src: "projects/Experience_1.jpg", caption: "" },
+                  { src: "projects/experience/Experience_1.jpg", caption: "" },
                 ],
     },
 ];

@@ -141,32 +141,193 @@ export const BeyondResearch = () => (
   </Page>
 );
 
+
 export const ProjectDetail = () => {
   const { id } = useParams();
   const p = projects[Number(id)];
-  if (!p) return <Page title="Project not found"><Link to="/projects" className="text-accent hover:underline">← Back to projects</Link></Page>;
+
+  if (!p) {
+    return (
+      <Page title="Project not found">
+        <Link to="/projects" className="text-accent hover:underline">
+          ← Back to projects
+        </Link>
+      </Page>
+    );
+  }
+
   return (
     <Page title={p.name}>
-      <Link to="/projects" className="mb-6 inline-block text-sm text-accent hover:underline">← Back to projects</Link>
-      {p.image && <img src={p.image} alt={`Screenshot of ${p.name}`} className="mb-6 aspect-video w-full rounded-lg object-cover" />}
+      <Link
+        to="/projects"
+        className="mb-6 inline-block text-sm text-accent hover:underline"
+      >
+        ← Back to projects
+      </Link>
+
+      {p.image && (
+        <img
+          src={p.image}
+          alt={`Screenshot of ${p.name}`}
+          onError={(e) => (e.currentTarget.style.display = "none")}
+          className="mb-6 aspect-video w-full rounded-lg object-cover"
+        />
+      )}
+
       <div className="space-y-4 leading-relaxed text-slate-700">
         <p>{p.description}</p>
-        {p.details?.map((d) => <p key={d}>{d}</p>)}
+        {!p.content && p.details?.map((paragraph) => (
+          <p key={paragraph}>{paragraph}</p>
+        ))}
       </div>
-      {p.gallery && (
+
+      {p.content && (
+        <div className="mt-6 space-y-6 leading-relaxed text-slate-700">
+          {p.content.map((block, index) => {
+
+            if (block.type === "heading") {
+              return (
+                <h2 key={index} className="mt-8 font-serif text-2xl font-semibold text-ink">
+                  {block.text}
+                </h2>
+              );
+            }
+            // if (block.type === "paragraph") {
+            //   return <p key={index}>{block.text}</p>;
+            // }
+            if (block.type === "paragraph") {
+              const parts = block.text.split(
+                /(\*\*[^*]+\*\*|\[[^\]]+\]\(https?:\/\/[^\s)]+\))/g,
+              );
+
+              return (
+                <p key={index}>
+                  {parts.map((part, partIndex) => {
+                    if (partIndex % 2 === 0) {
+                      return part;
+                    }
+
+                    const link = part.match(/^\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)$/);
+
+                    if (link) {
+                      const [, label, url] = link;
+
+                      return (
+                        <a
+                          key={partIndex}
+                          href={url}
+                          className="text-accent underline underline-offset-2"
+                        >
+                          {label}
+                        </a>
+                      );
+                    }
+
+                    return (
+                      <strong key={partIndex} className="font-semibold">
+                        {part.slice(2, -2)}
+                      </strong>
+                    );
+                  })}
+                </p>
+              );
+            }
+            const images = block.type === "image-row" ? block.images : [block];
+
+            return (
+              <div key={index} className="flex flex-wrap items-start gap-6">
+                {images.map((image) => (
+                  <figure key={image.src} className="min-w-0 flex-1 basis-56">
+                    <img
+                      src={image.src}
+                      alt={image.caption}
+                      loading="lazy"
+                      onError={(event) => {
+                        event.currentTarget.style.display = "none";
+                      }}
+                      className="mx-auto block h-auto max-h-[32rem] max-w-full rounded-lg object-contain"
+                    />
+                    <figcaption className="mt-2 text-center text-sm text-slate-500">
+                      {image.caption}
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+            );
+          })}
+        </div>
+      )}
+
+      {!p.content && p.gallery && (
         <div className="mt-8 grid gap-6 sm:grid-cols-2">
-          {p.gallery.map((g) => (
-            <figure key={g.src}>
-              <img src={g.src} alt={g.caption} loading="lazy"
+          {p.gallery.map((image) => (
+            <figure key={image.src}>
+              <img
+                src={image.src}
+                alt={image.caption}
+                loading="lazy"
                 onError={(e) => (e.currentTarget.style.display = "none")}
-                className="aspect-video w-full rounded-lg border border-slate-200 object-cover" />
-              <figcaption className="mt-2 text-sm text-slate-500">{g.caption}</figcaption>
+                className="aspect-video w-full rounded-lg border border-slate-200 object-cover"
+              />
+              <figcaption className="mt-2 text-sm text-slate-500">
+                {image.caption}
+              </figcaption>
             </figure>
           ))}
         </div>
       )}
-      <div className="mt-8 flex flex-wrap gap-2">{p.tags.map((t) => <span key={t} className="rounded bg-tint px-2 py-0.5 text-xs text-accent">{t}</span>)}</div>
-      {p.link && <a href={p.link} target="_blank" rel="noreferrer" className="mt-8 inline-block rounded-md border border-slate-300 px-4 py-2 text-sm font-medium transition-colors hover:border-accent hover:text-accent">View on GitHub</a>}
+
+      <div className="mt-8 flex flex-wrap gap-2">
+        {p.tags.map((tag) => (
+          <span
+            key={tag}
+            className="rounded bg-tint px-2 py-0.5 text-xs text-accent"
+          >
+            {tag}
+          </span>
+        ))}
+      </div>
+
+      {p.link && (
+        <a
+          href={p.link}
+          target="_blank"
+          rel="noreferrer"
+          className="mt-8 inline-block rounded-md border border-slate-300 px-4 py-2 text-sm font-medium transition-colors hover:border-accent hover:text-accent"
+        >
+          View on GitHub ↗
+        </a>
+      )}
     </Page>
   );
 };
+
+// export const ProjectDetail = () => {
+//   const { id } = useParams();
+//   const p = projects[Number(id)];
+//   if (!p) return <Page title="Project not found"><Link to="/projects" className="text-accent hover:underline">← Back to projects</Link></Page>;
+//   return (
+//     <Page title={p.name}>
+//       <Link to="/projects" className="mb-6 inline-block text-sm text-accent hover:underline">← Back to projects</Link>
+//       {p.image && <img src={p.image} alt={`Screenshot of ${p.name}`} className="mb-6 aspect-video w-full rounded-lg object-cover" />}
+//       <div className="space-y-4 leading-relaxed text-slate-700">
+//         <p>{p.description}</p>
+//         {p.details?.map((d) => <p key={d}>{d}</p>)}
+//       </div>
+//       {p.gallery && (
+//         <div className="mt-8 grid gap-6 sm:grid-cols-2">
+//           {p.gallery.map((g) => (
+//             <figure key={g.src}>
+//               <img src={g.src} alt={g.caption} loading="lazy"
+//                 onError={(e) => (e.currentTarget.style.display = "none")}
+//                 className="aspect-video w-full rounded-lg border border-slate-200 object-cover" />
+//               <figcaption className="mt-2 text-sm text-slate-500">{g.caption}</figcaption>
+//             </figure>
+//           ))}
+//         </div>
+//       )}
+//       <div className="mt-8 flex flex-wrap gap-2">{p.tags.map((t) => <span key={t} className="rounded bg-tint px-2 py-0.5 text-xs text-accent">{t}</span>)}</div>
+//       {p.link && <a href={p.link} target="_blank" rel="noreferrer" className="mt-8 inline-block rounded-md border border-slate-300 px-4 py-2 text-sm font-medium transition-colors hover:border-accent hover:text-accent">View on GitHub</a>}
+//     </Page>
+//   );
+// };
